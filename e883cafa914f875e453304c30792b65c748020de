@@ -34,6 +34,23 @@
       "parentUuid": "ce472740_6071bc49",
       "revId": "e883cafa914f875e453304c30792b65c748020de",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4452644b_e4e340ac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-07T04:22:36Z",
+      "side": 1,
+      "message": "yes, it belongs in the common kernel, and there is a better upstream commit to pick that msm8953 and sdm845 already have: https://review.lineageos.org/c/LineageOS/android_kernel_qcom_msm8998/+/517901",
+      "revId": "e883cafa914f875e453304c30792b65c748020de",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }

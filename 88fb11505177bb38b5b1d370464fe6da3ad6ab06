@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4d9618d_3b7dfc2c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38957
+      },
+      "writtenOn": "2026-12-07T01:16:59Z",
+      "side": 1,
+      "message": "Found a memory leak issue on a Pixel XL kept on a charger with acc 24/7, traced it to some seq_read buffers. Patched kernel works well on my device.",
+      "revId": "88fb11505177bb38b5b1d370464fe6da3ad6ab06",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}

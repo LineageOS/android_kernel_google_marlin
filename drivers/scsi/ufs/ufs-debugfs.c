@@ -365,6 +365,7 @@ static ssize_t ufsdbg_err_inj_scenario_write(struct file *file,
 static const struct file_operations ufsdbg_err_inj_scenario_ops = {
 	.open		= ufsdbg_err_inj_scenario_open,
 	.read		= seq_read,
+	.release	= single_release,
 	.write		= ufsdbg_err_inj_scenario_write,
 };
 
@@ -406,6 +407,7 @@ static ssize_t ufsdbg_err_inj_stats_write(struct file *file,
 static const struct file_operations ufsdbg_err_inj_stats_ops = {
 	.open		= ufsdbg_err_inj_stats_open,
 	.read		= seq_read,
+	.release	= single_release,
 	.write		= ufsdbg_err_inj_stats_write,
 };
 
@@ -590,6 +592,7 @@ static ssize_t ufsdbg_tag_stats_write(struct file *filp,
 static const struct file_operations ufsdbg_tag_stats_fops = {
 	.open		= ufsdbg_tag_stats_open,
 	.read		= seq_read,
+	.release	= single_release,
 	.write		= ufsdbg_tag_stats_write,
 };
 
@@ -661,6 +664,7 @@ static ssize_t ufsdbg_query_stats_write(struct file *filp,
 static const struct file_operations ufsdbg_query_stats_fops = {
 	.open		= ufsdbg_query_stats_open,
 	.read		= seq_read,
+	.release	= single_release,
 	.write		= ufsdbg_query_stats_write,
 };
 
@@ -765,6 +769,7 @@ static ssize_t ufsdbg_err_stats_write(struct file *filp,
 static const struct file_operations ufsdbg_err_stats_fops = {
 	.open		= ufsdbg_err_stats_open,
 	.read		= seq_read,
+	.release	= single_release,
 	.write		= ufsdbg_err_stats_write,
 };
 
@@ -845,6 +850,7 @@ static int ufsdbg_host_regs_open(struct inode *inode, struct file *file)
 static const struct file_operations ufsdbg_host_regs_fops = {
 	.open		= ufsdbg_host_regs_open,
 	.read		= seq_read,
+	.release	= single_release,
 };
 
 static int ufsdbg_dump_device_desc_show(struct seq_file *file, void *data)
@@ -965,6 +971,7 @@ static int ufsdbg_show_hba_open(struct inode *inode, struct file *file)
 static const struct file_operations ufsdbg_show_hba_fops = {
 	.open		= ufsdbg_show_hba_open,
 	.read		= seq_read,
+	.release	= single_release,
 };
 
 static int ufsdbg_dump_device_desc_open(struct inode *inode, struct file *file)
@@ -976,6 +983,7 @@ static int ufsdbg_dump_device_desc_open(struct inode *inode, struct file *file)
 static const struct file_operations ufsdbg_dump_device_desc = {
 	.open		= ufsdbg_dump_device_desc_open,
 	.read		= seq_read,
+	.release	= single_release,
 };
 
 static int ufsdbg_power_mode_show(struct seq_file *file, void *data)
@@ -1213,6 +1221,7 @@ static int ufsdbg_power_mode_open(struct inode *inode, struct file *file)
 static const struct file_operations ufsdbg_power_mode_desc = {
 	.open		= ufsdbg_power_mode_open,
 	.read		= seq_read,
+	.release	= single_release,
 	.write		= ufsdbg_power_mode_write,
 };
 
@@ -1392,6 +1401,7 @@ static int ufsdbg_req_stats_open(struct inode *inode, struct file *file)
 static const struct file_operations ufsdbg_req_stats_desc = {
 	.open		= ufsdbg_req_stats_open,
 	.read		= seq_read,
+	.release	= single_release,
 	.write		= ufsdbg_req_stats_write,
 };
 
@@ -1440,6 +1450,7 @@ static ssize_t ufsdbg_reset_controller_write(struct file *filp,
 static const struct file_operations ufsdbg_reset_controller = {
 	.open		= ufsdbg_reset_controller_open,
 	.read		= seq_read,
+	.release	= single_release,
 	.write		= ufsdbg_reset_controller_write,
 };
 
